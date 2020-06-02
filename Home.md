@@ -2,12 +2,15 @@ Welcome to the AMREEN_UML_dia wiki!
 Here I proposed UML diagrams of a e-commerce site. The site has two parts. 
 1. Admin panel 
 2. customer panel
+
+
 Admin Panel:
 1. In the login page a person can login with it's user name and passward.
 2. A new admin needs to login with email and employee id.
 3. A new page opens up that will be a home page where stocks, orders and solutions are provided.
 4. customer will come to know about various offers and discounts.
 5. Admins can moderate customer's online pay system.
+
 
 Customer Panel:
 
